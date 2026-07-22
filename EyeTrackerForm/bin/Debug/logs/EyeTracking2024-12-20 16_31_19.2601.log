@@ -1,0 +1,27 @@
+2024-12-20 16:31:19.2601 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c004
+2024-12-20 16:31:19.4682 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 739, 842, 831, 982, 215
+2024-12-20 16:31:28.1267 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c004
+2024-12-20 16:31:28.2089 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 451, 574, 660, 779, 214
+2024-12-20 16:31:28.5134 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-12-20 16:31:28.6887 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-12-20 16:31:28.8947 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-12-20 16:31:29.1837 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-12-20 16:31:29.5528 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-12-20 16:42:45.3653 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c005
+2024-12-20 16:42:45.4544 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 366, 491, 530, 645, 243
+2024-12-20 16:42:51.0369 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c005
+2024-12-20 16:42:51.1181 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 699, 837, 676, 842, 235
+2024-12-20 16:55:08.0273 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c006
+2024-12-20 16:55:08.1119 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 699, 837, 676, 842, 220
+2024-12-20 16:55:16.9637 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c006
+2024-12-20 16:55:17.0421 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 366, 491, 530, 645, 243

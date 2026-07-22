@@ -1,0 +1,289 @@
+2024-07-11 10:59:39.8256 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c001
+2024-07-11 10:59:40.0381 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 491, 665, 520, 655, 209
+2024-07-11 10:59:48.5741 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c001
+2024-07-11 10:59:48.6537 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 368, 507, 395, 541, 200
+2024-07-11 10:59:51.9644 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 10:59:52.0113 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 10:59:52.0276 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 10:59:52.0755 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 10:59:52.1558 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 10:59:52.2196 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 10:59:52.2522 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 10:59:52.5559 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 10:59:52.6041 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 10:59:52.8442 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 10:59:56.3674 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 10:59:56.3830 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 10:59:56.4145 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 10:59:56.4957 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 10:59:57.1359 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 10:59:57.3439 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 10:59:57.4246 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 10:59:58.0638 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 10:59:58.1922 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 10:59:58.5283 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 10:59:58.6867 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 10:59:58.9767 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 10:59:58.9937 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 10:59:59.1532 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 10:59:59.5042 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 10:59:59.5520 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 10:59:59.8085 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:00:00.0327 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:00:00.5302 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:00:00.5613 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:00:00.6427 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:00:00.7231 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:00:00.7390 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:00:00.8509 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:00:00.8828 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:00:00.9444 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:00:00.9945 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:00:01.0428 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:00:01.1064 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:00:01.1879 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:00:01.2193 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:00:01.2359 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:00:01.2665 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:00:01.3629 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:00:01.4919 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:00:01.5239 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:00:02.9162 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:00:03.4598 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:00:03.7319 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:00:04.0853 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:00:04.1167 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:00:04.1337 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:00:14.5100 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:00:14.5897 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:01:18.4625 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:01:39.6782 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:01:39.8223 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:01:40.0143 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:01:55.4829 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:01:55.6591 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:01:55.7075 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:01:56.2032 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:01:56.2350 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:01:57.3242 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:01:57.5639 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:01:58.3327 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:01:59.7904 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:00.1093 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:01.3105 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:01.4872 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:01.5041 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:01.7754 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:01.8713 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:01.9994 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:02.0161 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:02.0800 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:02.1271 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:02.1602 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:02.2077 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:03.2156 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:03.2650 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:03.7771 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:03.7941 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:03.8107 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:04.0002 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:04.1456 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:04.3696 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:04.5124 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:45.6976 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:45.7143 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:45.8580 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:46.2731 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:46.8507 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:46.9463 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-07-11 11:02:47.2986 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400

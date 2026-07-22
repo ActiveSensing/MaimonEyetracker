@@ -1,0 +1,438 @@
+2024-11-05 12:41:58.3615 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.3882 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.3882 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.4024 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.4196 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.4362 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.4524 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.4696 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.4849 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.5001 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.5159 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.5327 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.5492 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.5647 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.5806 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.5975 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.6104 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.6268 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.6425 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.6609 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.6769 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.6927 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.7092 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.7255 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.7409 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.7568 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.7728 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.7890 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.8052 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.8209 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.8372 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.8532 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.8690 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.8852 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.9004 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.9167 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.9331 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.9331 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.9655 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.9816 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:58.9965 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:59.0129 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:59.0290 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:59.0452 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:59.0613 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:59.0770 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:59.0935 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:59.1092 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:59.1249 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:59.1416 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:59.1564 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:59.1733 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:59.1894 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:59.2052 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:59.2216 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:59.2380 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:59.2535 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:59.2696 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:59.2846 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:59.3010 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:59.3178 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:59.3332 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:59.3492 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:59.3657 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:59.3797 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:59.3974 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:41:59.4133 ERROR OpenCV:  
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-11-05 12:46:48.4241 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c001
+2024-11-05 12:46:48.6172 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 398, 532, 738, 884, 200
+2024-11-05 12:47:01.9001 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c001
+2024-11-05 12:47:01.9716 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 496, 649, 660, 779, 209
+2024-11-05 12:47:59.5172 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c011
+2024-11-05 12:47:59.5976 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 398, 532, 738, 884, 215
+2024-11-05 12:48:06.7409 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c011
+2024-11-05 12:48:06.8162 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 496, 649, 660, 779, 214
+2024-11-05 13:05:38.0368 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c002
+2024-11-05 13:05:38.1124 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 521, 659, 873, 1019, 214
+2024-11-05 13:06:00.0915 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c002
+2024-11-05 13:06:00.1648 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 432, 566, 977, 1113, 215
+2024-11-05 13:26:11.3874 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c003
+2024-11-05 13:26:11.4725 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 442, 589, 748, 873, 230
+2024-11-05 13:26:35.5162 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c003
+2024-11-05 13:26:35.5910 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 449, 614, 666, 790, 238
+2024-11-05 13:43:21.0201 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c004
+2024-11-05 13:43:21.0999 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 479, 624, 790, 915, 242
+2024-11-05 13:56:43.6015 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig1\r01c001
+2024-11-05 13:56:43.6873 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 479, 624, 790, 915, 227
+2024-11-05 13:59:18.8814 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c005
+2024-11-05 13:59:18.9487 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 479, 624, 790, 915, 227
+2024-11-05 13:59:29.8807 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c005
+2024-11-05 13:59:29.9609 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 427, 564, 768, 888, 225
+2024-11-05 14:14:27.2455 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig1\r01c001
+2024-11-05 14:14:27.3326 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 479, 624, 790, 915, 227
+2024-11-05 14:14:50.9737 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig1\r01c001
+2024-11-05 14:14:51.0410 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 427, 564, 768, 888, 240
+2024-11-05 14:21:53.9392 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c006
+2024-11-05 14:21:54.0293 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 479, 604, 840, 945, 227
+2024-11-05 14:22:04.8682 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c006
+2024-11-05 14:22:04.9417 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 402, 529, 768, 888, 240
+2024-11-05 14:28:05.0671 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c066
+2024-11-05 14:28:05.1502 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 402, 529, 768, 888, 230
+2024-11-05 14:28:13.7080 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c066
+2024-11-05 14:28:13.7807 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 479, 604, 840, 945, 227

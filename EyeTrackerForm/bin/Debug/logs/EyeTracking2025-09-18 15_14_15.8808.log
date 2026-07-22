@@ -1,0 +1,16 @@
+2025-09-18 15:14:15.8808 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c002
+2025-09-18 15:14:16.0872 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 582, 732, 560, 777, 218
+2025-09-18 15:14:18.0580 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2025-09-18 15:14:18.1567 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2025-09-18 15:14:18.2235 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2025-09-18 15:14:20.1115 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2025-09-18 15:15:33.8625 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c002
+2025-09-18 15:15:33.9449 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 582, 732, 560, 777, 155

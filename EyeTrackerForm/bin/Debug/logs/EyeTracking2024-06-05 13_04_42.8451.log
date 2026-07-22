@@ -1,0 +1,683 @@
+2024-06-05 13:04:42.8451 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:42.8725 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:42.8763 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:42.8763 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:42.9030 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:42.9196 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:42.9363 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:42.9529 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:42.9694 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:42.9859 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.0024 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.0190 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.0362 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.0521 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.0687 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.0856 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.1022 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.1188 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.1353 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.1518 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.1684 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.1852 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.2015 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.2184 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.2349 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.2517 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.2676 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.2846 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.3008 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.3182 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.3344 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.3509 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.3675 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.3842 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.4008 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.4173 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.4341 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.4506 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.4669 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.4838 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.5001 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.5167 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.5334 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.5506 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.5662 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.5831 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.5999 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.6165 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.6329 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.6497 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.6662 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.6828 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.6997 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.7159 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.7325 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.7487 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.7658 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.7820 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.7987 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.8151 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.8318 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.8486 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.8652 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.8818 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.8984 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.9151 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.9316 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.9483 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.9648 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.9816 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:43.9980 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:44.0144 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:44.0314 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:44.0473 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:44.0643 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:44.0813 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:44.0976 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:44.1142 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:44.1305 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:44.1472 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:44.1639 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:44.1806 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:44.1970 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:44.2138 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:44.2303 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:44.2469 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:44.2635 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:44.2800 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:44.2963 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:44.3131 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:44.3299 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:44.3465 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:44.3631 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:44.3796 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:44.3963 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:44.4132 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:44.4295 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:04:44.4461 ERROR OpenCV: Bad input roi 
+   at Emgu.CV.CvInvoke.CvErrorHandler(Int32 status, IntPtr funcName, IntPtr errMsg, IntPtr fileName, Int32 line, IntPtr userData)
+   at Emgu.CV.CvInvoke.cvGetImageSubRect(IntPtr imagePtr, Rectangle& rect)
+   at Emgu.CV.Image`2.GetSubRect(Rectangle rect)
+   at Emgu.CV.Image`2.Copy(Rectangle roi)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 286
+2024-06-05 13:05:22.2944 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c001
+2024-06-05 13:05:22.5321 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 457, 579, 343, 510, 209
+2024-06-05 13:05:33.6097 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c001
+2024-06-05 13:05:33.6856 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 509, 674, 437, 634, 200
+2024-06-05 13:06:49.3463 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c011
+2024-06-05 13:06:49.4291 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 457, 579, 343, 510, 244
+2024-06-05 13:06:54.3683 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c011
+2024-06-05 13:06:54.4400 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 509, 674, 437, 634, 215
+2024-06-05 13:22:25.1955 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c002
+2024-06-05 13:22:25.2803 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 482, 649, 308, 510, 244
+2024-06-05 13:22:35.5722 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c002
+2024-06-05 13:22:35.6460 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 539, 699, 447, 639, 215
+2024-06-05 13:22:44.4747 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-06-05 13:22:55.5077 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-06-05 13:22:55.6074 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-06-05 13:22:55.6902 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-06-05 13:23:06.7730 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-06-05 13:39:16.3204 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c003
+2024-06-05 13:39:16.4007 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 482, 649, 308, 510, 211
+2024-06-05 13:39:44.7897 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c003
+2024-06-05 13:39:44.8667 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 539, 699, 447, 639, 205
+2024-06-05 13:40:41.8753 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c033
+2024-06-05 13:40:41.9477 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 482, 649, 308, 510, 235
+2024-06-05 13:41:14.9348 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c033
+2024-06-05 13:41:15.0068 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 539, 699, 447, 639, 205
+2024-06-05 13:57:34.9394 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c004
+2024-06-05 13:57:35.0258 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 482, 649, 308, 510, 222
+2024-06-05 13:57:46.2275 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c004
+2024-06-05 13:57:46.3071 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 539, 699, 447, 639, 205
+2024-06-05 13:57:51.0162 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-06-05 13:57:51.4803 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-06-05 13:57:51.5322 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-06-05 13:57:51.8631 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-06-05 13:57:51.8962 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-06-05 13:57:52.1283 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-06-05 13:57:52.1949 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-06-05 13:57:52.3111 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-06-05 13:57:52.3787 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-06-05 13:57:52.4106 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-06-05 13:57:52.5613 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-06-05 13:57:52.6916 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-06-05 13:57:53.3232 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-06-05 13:57:53.5222 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-06-05 13:57:54.0689 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-06-05 13:57:54.5831 ERROR Value was either too large or too small for an Int32. 
+   at System.Convert.ToInt32(Double value)
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 400
+2024-06-05 14:12:22.8659 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c005
+2024-06-05 14:12:22.9499 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 391, 579, 308, 510, 237
+2024-06-05 14:13:17.8181 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c005
+2024-06-05 14:13:17.8963 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 607, 782, 447, 639, 195
+2024-06-05 14:14:32.7545 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c055
+2024-06-05 14:14:32.8367 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 607, 782, 447, 639, 225
+2024-06-05 14:14:39.8591 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c055
+2024-06-05 14:14:39.9289 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 391, 579, 308, 510, 202

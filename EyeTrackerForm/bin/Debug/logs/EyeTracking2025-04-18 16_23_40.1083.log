@@ -1,0 +1,44 @@
+2025-04-18 16:23:40.1083 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c001
+2025-04-18 16:23:40.3078 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 484, 639, 689, 867, 191
+2025-04-18 16:23:51.8396 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c001
+2025-04-18 16:23:51.9167 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 419, 596, 562, 790, 174
+2025-04-18 16:41:03.9331 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c002
+2025-04-18 16:41:04.0185 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 524, 699, 664, 867, 226
+2025-04-18 16:41:09.0524 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c002
+2025-04-18 16:41:09.1270 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 354, 546, 542, 750, 205
+2025-04-18 16:57:24.2258 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c003
+2025-04-18 16:57:24.3077 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 541, 724, 468, 750, 236
+2025-04-18 16:57:33.6659 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c003
+2025-04-18 16:57:33.7405 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 524, 699, 664, 867, 226
+2025-04-18 17:13:53.8714 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c004
+2025-04-18 17:13:53.9541 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 509, 659, 664, 867, 201
+2025-04-18 17:14:10.0464 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c004
+2025-04-18 17:14:10.1150 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 541, 724, 551, 717, 221
+2025-04-18 17:29:49.4854 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c005
+2025-04-18 17:29:49.5715 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 509, 659, 694, 867, 226
+2025-04-18 17:30:01.8289 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c005
+2025-04-18 17:30:01.9030 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 574, 749, 614, 769, 221
+2025-04-18 17:45:48.0756 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c006
+2025-04-18 17:45:48.1624 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 574, 749, 584, 769, 236
+2025-04-18 17:46:03.0031 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c006
+2025-04-18 17:46:03.0792 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 509, 679, 694, 867, 226
+2025-04-18 18:01:08.4246 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c007
+2025-04-18 18:01:08.5123 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 509, 679, 694, 867, 211
+2025-04-18 18:01:25.4899 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig2\r02c007
+2025-04-18 18:01:25.5654 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 615, 790, 624, 821, 204
+2025-04-18 18:15:25.8467 ERROR Thread was being aborted. 
+   at System.Threading.Monitor.ObjWait(Boolean exitContext, Int32 millisecondsTimeout, Object obj)
+   at System.Threading.SemaphoreSlim.WaitUntilCountOrTimeout(Int32 millisecondsTimeout, UInt32 startTime, CancellationToken cancellationToken)
+   at System.Threading.SemaphoreSlim.Wait(Int32 millisecondsTimeout, CancellationToken cancellationToken)
+   at System.Collections.Concurrent.BlockingCollection`1.TryTakeWithNoTimeValidation(T& item, Int32 millisecondsTimeout, CancellationToken cancellationToken, CancellationTokenSource combinedTokenSource)
+   at System.Collections.Concurrent.BlockingCollection`1.TryTake(T& item, Int32 millisecondsTimeout, CancellationToken cancellationToken)
+   at System.Collections.Concurrent.BlockingCollection`1.Take()
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 282
+2025-04-18 18:15:26.8421 ERROR Thread was being aborted. 
+   at System.Threading.Monitor.ObjWait(Boolean exitContext, Int32 millisecondsTimeout, Object obj)
+   at System.Threading.SemaphoreSlim.WaitUntilCountOrTimeout(Int32 millisecondsTimeout, UInt32 startTime, CancellationToken cancellationToken)
+   at System.Threading.SemaphoreSlim.Wait(Int32 millisecondsTimeout, CancellationToken cancellationToken)
+   at System.Collections.Concurrent.BlockingCollection`1.TryTakeWithNoTimeValidation(T& item, Int32 millisecondsTimeout, CancellationToken cancellationToken, CancellationTokenSource combinedTokenSource)
+   at System.Collections.Concurrent.BlockingCollection`1.TryTake(T& item, Int32 millisecondsTimeout, CancellationToken cancellationToken)
+   at System.Collections.Concurrent.BlockingCollection`1.Take()
+   at EyeTrackerForm.CameraInstance.DoPupilTracking() in C:\Users\fenklab\source\repos\EyeTrackerForm\EyeTrackerForm\CameraInstance.cs:line 282

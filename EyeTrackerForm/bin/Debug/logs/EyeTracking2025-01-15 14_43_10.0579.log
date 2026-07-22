@@ -1,0 +1,8 @@
+2025-01-15 14:43:10.0579 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c001
+2025-01-15 14:43:10.2601 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 466, 657, 771, 957, 215
+2025-01-15 14:43:19.8620 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c001
+2025-01-15 14:43:19.9410 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 521, 689, 738, 863, 214
+2025-01-15 15:00:25.8560 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c002
+2025-01-15 15:00:25.9421 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 466, 657, 843, 1002, 220
+2025-01-15 15:00:34.9449 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c002
+2025-01-15 15:00:35.0140 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 556, 704, 758, 918, 207

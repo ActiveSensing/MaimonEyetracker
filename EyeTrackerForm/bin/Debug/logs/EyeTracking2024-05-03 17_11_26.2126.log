@@ -1,0 +1,4 @@
+2024-05-03 17:11:26.2126 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c001
+2024-05-03 17:11:26.4111 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 291, 441, 520, 675, 209
+2024-05-03 17:25:50.8837 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c002
+2024-05-03 17:25:50.9707 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 291, 441, 520, 675, 233

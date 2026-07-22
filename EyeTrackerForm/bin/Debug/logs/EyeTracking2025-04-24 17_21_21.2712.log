@@ -1,0 +1,16 @@
+2025-04-24 17:21:21.2712 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c012
+2025-04-24 17:21:21.4704 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 424, 591, 634, 811, 218
+2025-04-24 17:21:28.3081 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c012
+2025-04-24 17:21:28.3848 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 599, 732, 478, 645, 222
+2025-04-24 17:33:29.3235 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c012
+2025-04-24 17:33:29.4143 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 424, 591, 634, 811, 218
+2025-04-24 17:33:37.6509 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c012
+2025-04-24 17:33:37.7248 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 599, 732, 478, 645, 222
+2025-04-24 17:55:09.7169 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c013
+2025-04-24 17:55:09.7961 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 241, 391, 634, 811, 187
+2025-04-24 17:55:19.3717 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c013
+2025-04-24 17:55:19.4486 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 749, 873, 458, 603, 209
+2025-04-24 18:19:48.7565 INFO Output directory did not exist. Creating output directory C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c014
+2025-04-24 18:19:48.8411 INFO Pupil recodings stared on camera 21554827 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 516, 649, 520, 665, 224
+2025-04-24 18:19:56.9566 INFO Output directory: C:\Users\fenklab\Desktop\eye_tracking_data\rig3\r03c014
+2025-04-24 18:19:57.0250 INFO Pupil recodings stared on camera 21554817 with the following TOP, BOTTOM, LEFT, RIGHT, THRESHOLD values: 549, 699, 717, 884, 162
